@@ -1,0 +1,199 @@
+/* ESTILOS TODA LA PÁGINA */
+
+body {
+    font-family: 'Georgia', serif;  /* Fuente inicial Georgia, segunda opción serif */
+    background-color: #fdf6f0;     /* Color apra el fondo */
+    color: #2c2c2c;                /* Color del texto general: gris oscuro */
+}
+
+
+/* CABECERA */
+
+.cabecera {
+    display: flex;                       /* Coloca los elementos en fila horizontal */
+    justify-content: space-between;      /* Uno a la izquierda, otro a la derecha */
+}
+
+
+/* MENÚ DESPLEGABLE */
+
+.Menu {
+    position: relative;             /* Hace que los elementos de dentro del div sepan que deben ubicarse dentro del menú en él */
+    display: inline-block;          /* Se adapta al tamaño de su contenido */
+}
+
+.Menu-Desplegable {
+    display: none;         /* Oculto por defecto */
+    position: absolute;    /* Se pone por encima del contenido sin mover el resto */
+    background: #f8f8f8;   /* Fondo claro para el desplegable */
+}
+
+/* Esto es lo que hace que el menú aparezca al hacer clic, es decir, si el usuario ha hecho clic dentro de .Menu, muestra el .Menu-Desplegable */
+.Menu:focus-within .Menu-Desplegable {
+    display: block; /* Muestra el menú desplegable cuando el botón es clickeado */
+}
+
+
+/* NOMBRE DE LA TIENDA */
+
+.logo-tienda h1 {
+    color: #702e5c;        /* Color para el nombre */
+    font-size: 22px;         /* Tamaño del texto del nombre */
+    letter-spacing: 2px;     /* Separa un poco las letras para un efecto más elegante */
+}
+
+
+/* SECCIÓN INICIO */
+
+.inicio h2 {
+    font-size: 32px;           /* Título grande de bienvenida */
+    margin-bottom: 10px;      /* Espacio entre el título y el párrafo de abajo */
+    color: #682e2e;        /* Color para el titulo */
+}
+
+.inicio p {
+    font-size: 18px;         /* Tamaño texto parrafo del inicio */
+    text-align: center;      /* Centra el texto horizontalmente */
+    color: #7e7e7e;        
+}
+
+/* GALERÍA */
+
+.seccion-galeria {
+    text-align: center;    /* Centra todo el contenido de la sección */
+}
+
+.seccion-galeria h2 {
+    font-size: 29px;         /* Tamaño titulo */
+    margin-bottom: 20px;     /* Espacio bajo el título */
+    color: #7c5139;       
+}
+
+/* Foto grande principal */
+#foto-principal {
+    width: 100%;                          /* Ocupa todo el ancho disponible */
+    max-width: 700px;                    /* Ancho maximo */
+    height: 450px;                      /* Altura fija para la foto principal */
+    background-color: #fdf6f0 ;      /* Fondo crema */
+    display: block;                   /* Necesario para que el margin: auto funcione y la centre */
+    margin: 0 auto 16px;             /* Centrada horizontalmente, con margen inferior */
+}
+
+/* Contenedor de las miniaturas */
+.miniaturas {
+    display: flex;                     /* Las coloca en fila */
+    justify-content: center;          /* Las centra horizontalmente */
+    gap: 10px;                       /* Espacio entre cada miniatura */
+    max-width: 700px;               /* Mismo ancho máximo que la foto principal */
+    margin: 0 auto;                /* Centra el contenedor horizontalmente */
+}
+
+/* Cada imagen miniatura */
+.miniaturas img {
+    width: 150px;                               /* Ancho  miniatura */
+    height: 100px;                             /* Alto  miniatura */
+    background-color: #fdf6f0;              /* color fondo */
+    cursor: pointer;                         /* El cursor se convierte en mano al pasar por encima */
+    border: 3px solid transparent;          /* Borde invisible que reserva el espacio para que la imagen no se mueva al seleccionarla */
+}
+
+/* Miniatura actualmente seleccionada */
+.miniaturas img.activa {
+    border-color: #7c5139;      /* Borde marrón para indicar cuál está seleccionada */
+}
+
+
+/* SECCIÓN PRODUCTOS */
+
+.seccion-productos {
+    padding: 50px 30px;    /* Espacio interior arriba/abajo y a los lados */
+    text-align: center;    /* Centra  el contenido  */
+}
+
+.seccion-productos h2 {
+    font-size: 29px;       /* Título de la sección productos */
+    margin-bottom: 30px;   /* Espacio bajo el título */
+    color: #7c5139;     
+}
+
+
+/* Cada tarjeta de producto */
+.tarjeta-producto {
+    display: inline-block;  /* Hace que las tarjetas se coloquen en fila */
+    width: 22%;             /* Cada tarjeta ocupa el 22% del ancho total, resto es para los márgenes) */
+    margin: 10px;           /* Espacio alrededor de cada tarjeta */
+    vertical-align: top;    /* Alinea todas las tarjetas por la parte de arriba */
+}
+
+/* Imagen dentro de la tarjeta */
+.tarjeta-producto img {
+    width: 100%;           /* La imagen ocupa todo el ancho de la tarjeta */
+    height: 300px;         /* Altura fija  */
+    object-fit: cover;     /* Rellena el espacio recortando los bordes si hace falta */
+    margin-bottom: 12px;   /* Espacio entre la imagen y el texto */
+}
+
+/* Texto descriptivo de la tarjeta */
+.tarjeta-producto p {
+    font-size: 14px;       /* Tamaño texto para la descripción */
+    color: #cec0c0;       
+}
+
+/* Precio del producto */
+.tarjeta-producto .precio {
+    font-weight: bold;     /*  negrita  */
+    color: #c0392b;       
+}
+
+
+/* CALCULADORA */
+
+.container {
+    width: 100%;
+    max-width: 480px;      /* Ancho máximo para que no quede demasiado ancho */
+    margin: 0 auto;        /* Centrado horizontalmente */
+}
+
+/* Título principal de la calculadora */
+h1 {
+    text-align: center;    /* Centra el título horizontalmente */
+    font-size: 24px;       /* Tamaño del título principal */
+    font-weight: bold;     /* Pone el título en negrita */
+    color: #3b1f1f;       
+    margin-bottom: 6px;    /* Espacio bajo el título */
+}
+
+/* Subtítulo descriptivo */
+.subtitle {
+    text-align: center;    /* Centra el subtítulo horizontalmente */
+    color: #b05a8a;       
+    margin-bottom: 28px;   /* Espacio bajo el subtítulo */
+}
+
+/* Línea del total en negrita dentro del resultado */
+.resultado .total {
+    font-weight: bold;     /* Pone el total en negrita  */
+    font-size: 15px;       /* tamaño */
+    color: #1a1a1a;      
+}
+
+/* Títulos contacto */
+h2 {
+    text-align: center;    /* Centra el título horizontalmente */
+    font-size: 22px;       /* Tamaño  */
+    font-weight: bold;     /* Pone el título en negrita */
+    color: #3b1f1f;       
+    margin-bottom: 24px;   /* Espacio bajo el título */
+}
+
+
+/* PIE DE PÁGINA. */
+
+.pie-pagina {
+    background-color: #3b1f1f; /* Marrón muy oscuro */
+    color: #fdf6f0;           
+    text-align: center;        /* Centra el texto del pie */
+    padding: 16px;             /* Espacio interior del pie de página */
+    font-size: 13px;         
+    margin-top: 40px;          /* Separación del contenido anterior */
+}

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Perla</title> <!-- Texto que aparece en la pestaña del navegador -->
+            <link rel="stylesheet" href="style.css"> <!-- Conecta este HTML con el archivo de estilos style.css -->
+</head>
+
+<body>
+    <!--CABECERA: barra superior con menú y nombre tienda -->
+    <header class="cabecera">
+
+        <!-- MENÚ  -->
+        <div class="menu">
+            <div class="Menu" tabindex="0"> <!-- tabindex="0" necesario para que el menú desplegable funcione al hacer clic -->
+                <button class="Boton-menu">Menu</button> <!-- Botón que activa el menú desplegable -->
+                <ul class="Menu-Desplegable">
+                    <!-- Lista de enlaces del menú. Cada # lleva a la sección con ese id en la página -->
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#productos">Productos</a></li>
+                    <li><a href="#calculadora">Calculadora</a></li>
+                    <li><a href="#form-contacto">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- NOMBRE DE LA TIENDA -->
+        <div class="logo-tienda">
+            <h1>Perla</h1>
+        </div>
+    </header>
+
+        <!-- INICIO -->
+            <div id="inicio" class="inicio">
+                    <h2>Bienvenido/a a nuestra tienda</h2>
+                    <p>Descubre las últimas tendencias de moda</p>
+            </div>
+
+        <!-- GALERÍA  -->
+            <div class="seccion-galeria">
+                <!-- Imagen grande que se muestra arriba -->
+                <img id="foto-principal" src="logo.png" alt="Foto principal"> 
+                <!-- Imagenes pequeñas que se muestran abajo (miniaturas) --> 
+                <div class="miniaturas">    
+                    <img class="activa" src="logo.png" alt="Logo de la tienda con rosas a los laterales"> <!-- class="activa" marca cuál de las miniaturas está seleccionada actualmente -->
+                    <img src="logotienda.png" alt="Logo de la tienda más colorido en color rosa">
+                    <img src="texto.jpg" alt="Texto que dice date un gustito en fondo rosa">
+                    <img src="Textogracioso.jpg" alt="Texto que dice estan listos? se vienen cositas">
+                </div>
+             </div>
+
+    <!-- PRODUCTOS -->
+        <div id="productos" class="seccion-productos">
+            <h2>Nuestros Productos</h2>
+                <div class="grid-productos">
+                    <!--Cada div incluye, imagen descripción y precio-->
+                        <div class="tarjeta-producto">
+                            <img src="pantalon.jpg" alt="Pantalón">
+                            <h3>Pantalón</h3>
+                            <p>Pantalón blanco con dibujos en tonos rosas y negros</p>
+                            <p class="precio">25,00 €</p>
+                        </div>
+
+                        <div class="tarjeta-producto">
+                            <img src="camiseta.jpg" alt="Camiseta de pato">
+                            <h3>Camiseta de pato</h3>
+                            <p>Camiseta en tono beis claro con dibujo de dos patos en un fondo azul</p>
+                            <p class="precio">9,99 €</p>
+                        </div>
+
+                        <div class="tarjeta-producto">
+                            <img src="camisa.jpg" alt="Camiseta gato">
+                            <h3>Camiseta gato</h3>
+                            <p>Camiseta blanca con gato y la frase "Llegue tarde porque no queria venir"</p>
+                            <p class="precio">9,99 €</p>
+                        </div>
+
+                        <div class="tarjeta-producto">
+                            <img src="chaqueta.jpg" alt="Chaqueta negra">
+                            <h3>Chaqueta negra</h3>
+                            <p>Chaqueta negra con dibujos en tonos rosas y azules</p>
+                            <p class="precio">30,00 €</p>
+                        </div>
+
+                        <div class="tarjeta-producto">
+                            <img src="calcetin.jpg" alt="Calcetines">
+                            <h3>Calcetines Bob Esponja</h3>
+                            <p>5 pares de calcetines de diferentes personajes de la serie de Bob Esponja</p>
+                            <p class="precio">5.95 €</p>
+                        </div>
+
+                        <div class="tarjeta-producto">
+                            <img src="cazadora.jpg" alt="Cazadora morada">
+                            <h3>Cazadora Morada</h3>
+                            <p>Cazadora de color morado bomber</p>
+                            <p class="precio">30,00 €</p>
+                        </div>
+
+                        <div class="tarjeta-producto">
+                            <img src="camiseta2.jpg" alt="Camisetas">
+                            <h3>Camisetas</h3>
+                            <p>2 camisetas una blanca y otra negra del juego del dinosaurio</p>
+                            <p class="precio">18,00 €</p>
+                        </div>
+
+                        <div class="tarjeta-producto">
+                            <img src="conjunto.jpg" alt="Conjunto de chaqueta, top y pantalon corto">
+                            <h3>Conjunto de Verano</h3>
+                            <p>Conjunto de verano, pantalones vaqueros cortos, una camiseta fina de algodón blanca y una chaqueta marrón con margaritas</p>
+                            <p class="precio">49.99 €</p>
+                        </div>
+
+                    </div>
+        </div>
+    <!--CALCULADORA  -->
+    <!-- El usuario elige prenda y cantidad, y obtiene el precio con IVA incluido al pulsar el botón. -->
+    <div id="calculadora" class="container"> <!-- id para que el archivo js lo encuentre, class para el css -->
+        <h1>Calculadora de Compra</h1>
+        <p class="subtitle">Calcula el precio total de tu pedido con IVA incluido</p>
+
+        <!-- Menú desplegable para elegir la prenda.-->
+        <!--Cada opción tiene como value el precio sin IVA -->
+        <label for="prenda">Elige una prenda:</label> <!--Etiqueta del desplegable de tiendas-->
+        <select id="prenda"> 
+            <option value="25">Pantalón - 25 €</option>
+            <option value="9.99">Camiseta pato - 9.99 €</option>
+            <option value="9.99">Camiseta gato - 9.99 €</option>
+            <option value="5.95">Calcetines - 5.95 €</option>
+            <option value="30">Cazadora Morada - 30 €</option>
+            <option value="18">Camisetas - 18 €</option>
+            <option value="49.99">Conjunto Verano - 49.99 €</option>
+        </select>
+        <br>
+        <!-- Campo numérico para introducir cuántas unidades se quieren -->
+        <label for="cantidad">Cantidad de prendas:</label>
+            <input type="number" id="cantidad" value="1" min="1" />
+
+        <!-- Botón que ejecuta la función calcular() del JS -->
+            <button id="btn-calcular">Calcular precio</button>
+    <br>
+        <!-- RESULTADOS -->
+        <!--Los span con id son los que el JS actualiza dinámicamente -->
+        <div class="resultado">
+            <div>Cantidad: <span id="res-cantidad">1</span> prenda(s)</div>
+            <div>Precio sin IVA: <span id="res-siniva">—</span></div>
+            <div class="total">Total con IVA (16%): <span id="res-total">—</span></div>
+        </div>
+
+        <!-- CONTACTO -->
+        <form id="form-contacto">
+            <h2>Contáctanos</h2>
+                <label for="nombre">Tu nombre:</label>
+                    <input type="text" id="nombre" placeholder="Escribe tu nombre" />
+        <br>
+                <label for="email">Tu email:</label>
+                    <input type="email" id="email" placeholder="Escribe tu email" />
+            <!-- type="email" valida automáticamente que tenga formato de correo -->
+        <br>
+            <!-- type="submit" hace que al pulsarlo se dispare el evento submit del form -->
+            <button id="btn-contacto" type="submit">Enviar mensaje</button>
+        </form>
+
+    </div>
+
+        <!-- PIE DE PÁGINA -->
+        <footer class="pie-pagina">
+            <p>2026 Perla Todos los derechos reservados.</p>
+        </footer>
+    <!-- Conecta este HTML con el archivo script.js -->
+    <script src="script.js"></script>
+
+</body>
+</html>
